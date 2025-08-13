@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>ApnaHissa</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" />
+
+<style>
+    body {
+        font-family: 'Inter', sans-serif;
+        background: linear-gradient(135deg, #c9d6ff, #e2e2e2); /* light pastel */
+        background-size: 400% 400%;
+        animation: gradientBG 12s ease infinite;
+    }
+    @keyframes gradientBG {
+        0% { background-position: 0% 50%; }
+        50% { background-position: 100% 50%; }
+        100% { background-position: 0% 50%; }
+    }
+
+    #main-container {
+        backdrop-filter: blur(20px);
+        background-color: rgba(255, 255, 255, 0.3);
+        border: 1px solid rgba(255, 255, 255, 0.3);
+    }
+
+    .slider-container {
+        position: relative;
+        width: 200%;
+        display: flex;
+        transition: transform 0.6s cubic-bezier(0.77, 0, 0.175, 1);
+    }
+    .slider-active .slider-container {
+        transform: translateX(-50%);
+    }
+    .slider-panel {
+        width: 50%;
+        display: flex;
+        flex-shrink: 0;
+    }
+    @media (max-width: 768px) {
+        .slider-container {
+            flex-direction: column;
+            width: 100%;
+            height: 200%;
+        }
+        .slider-active .slider-container {
+            transform: translateY(-50%);
+        }
+        .slider-panel {
+            width: 100%;
+            height: 50%;
+        }
+    }
+
+    input[type="email"], input[type="password"], input[type="text"] {
+        background-color: rgba(255, 255, 255, 0.8);
+        transition: all 0.3s ease;
+    }
+    input:focus {
+        background-color: #fff;
+        border-color: #a1c4fd !important;
+        box-shadow: 0 0 0 3px rgba(161, 196, 253, 0.3);
+    }
+    button {
+        transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    button:hover {
+        transform: translateY(-2px);
+        box-shadow: 0px 8px 20px rgba(161, 196, 253, 0.4);
+    }
+    .pastel-gradient {
+        background: linear-gradient(135deg, #a1c4fd, #c2e9fb);
+    }
+    @keyframes shake {
+        0%, 100% { transform: translateX(0); }
+        20%, 60% { transform: translateX(-8px); }
+        40%, 80% { transform: translateX(8px); }
+    }
+    .shake {
+        animation: shake 0.5s ease;
+    }
+</style>
+</head>
+<body class="flex items-center justify-center min-h-screen p-4 md:p-8">
+
+<div id="main-container" class="bg-white rounded-3xl shadow-xl max-w-6xl w-full overflow-hidden relative">
+    <div class="slider-container">
+
+        <!-- Login Panel -->
+        <div class="slider-panel flex-col md:flex-row">
+            <div class="flex-1 p-8 md:p-16 flex flex-col justify-between">
+                <div>
+                    <div class="flex items-center mb-10">
+                        <span class="text-xl font-bold text-gray-800">ApnaHissa</span>
+                    </div>
+                    <h1 class="text-3xl font-semibold text-gray-900 mb-2">Welcome Back</h1>
+                    <p class="text-gray-500 mb-8 text-sm">Enter your email and password to access your account.</p>
+                    <form id="login-form" class="space-y-6">
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700">Email</label>
+                            <input type="email" id="login-email" placeholder="you@example.com" class="block w-full rounded-md border-gray-300 shadow-sm px-4 py-2 border">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700">Password</label>
+                            <input type="password" id="login-password" placeholder="****" class="block w-full rounded-md border-gray-300 shadow-sm px-4 py-2 border">
+                        </div>
+                        <button type="submit" id="loginButton" class="w-full py-2 px-4 rounded-md text-white bg-indigo-400">Log In</button>
+                    </form>
+                </div>
+            </div>
+            <div class="flex-1 p-8 md:p-12 flex items-center justify-center pastel-gradient text-white">
+                <div class="max-w-md text-center md:text-left">
+                    <h2 class="text-3xl font-bold mb-4">Own a Share of the Future</h2>
+                    <p class="text-white text-lg mb-8">Sign up to start investing in tokenized real-world assets.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Signup Panel -->
+        <div class="slider-panel flex-col md:flex-row">
+            <div class="flex-1 p-8 md:p-12 flex items-center justify-center pastel-gradient text-white">
+                <div class="max-w-md text-center md:text-left">
+                    <h2 class="text-3xl font-bold mb-4">Create Account!</h2>
+                    <p class="text-white text-lg mb-8">Don't have an account? Sign Up here.</p>
+                </div>
+            </div>
+            <div class="flex-1 p-8 md:p-16 flex flex-col justify-between">
+                <div>
+                    <div class="flex items-center mb-10">
+                        <span class="text-xl font-bold text-gray-800">ApnaHissa</span>
+                    </div>
+                    <h1 class="text-3xl font-semibold text-gray-900 mb-2">Join Us Today</h1>
+                    <p class="text-gray-500 mb-8 text-sm">Create an account to get started.</p>
+                    <form id="signup-form" class="space-y-6">
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700">Full Name</label>
+                            <input type="text" id="signup-name" placeholder="John Doe" class="block w-full rounded-md border-gray-300 shadow-sm px-4 py-2 border">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700">Email</label>
+                            <input type="email" id="signup-email" placeholder="you@example.com" class="block w-full rounded-md border-gray-300 shadow-sm px-4 py-2 border">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700">Password</label>
+                            <input type="password" id="signup-password" placeholder="****" class="block w-full rounded-md border-gray-300 shadow-sm px-4 py-2 border">
+                        </div>
+                        <button type="submit" class="w-full py-2 px-4 rounded-md text-white bg-indigo-400">Sign Up</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Arrow Button -->
+    <button id="slider-btn" class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-12 h-12 flex items-center justify-center bg-white rounded-full shadow-lg">
+        <i id="slider-arrow" class="fas fa-arrow-right"></i>
+    </button>
+</div>
+
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+    const mainContainer = document.getElementById('main-container');
+    const sliderBtn = document.getElementById('slider-btn');
+    const sliderArrow = document.getElementById('slider-arrow');
+    const loginForm = document.getElementById('login-form');
+    const signupForm = document.getElementById('signup-form');
+
+    function setArrow(isActive) {
+        sliderArrow.className = `fas ${isActive ? 'fa-arrow-left' : 'fa-arrow-right'}`;
+    }
+
+    sliderBtn.addEventListener('click', function () {
+        const active = mainContainer.classList.toggle('slider-active');
+        setArrow(active);
+    });
+
+    signupForm.addEventListener('submit', function (evt) {
+        evt.preventDefault();
+        const email = document.getElementById('signup-email').value;
+        document.getElementById('login-email').value = email;
+        mainContainer.classList.remove('slider-active');
+        setArrow(false);
+    });
+
+    loginForm.addEventListener('submit', function (evt) {
+        evt.preventDefault();
+        const email = document.getElementById('login-email').value;
+        const pass = document.getElementById('login-password').value;
+        if (!email || !pass) {
+            mainContainer.classList.add('shake');
+            setTimeout(() => mainContainer.classList.remove('shake'), 500);
+            return;
+        }
+        alert("Logged in!");
+    });
+});
+</script>
+</body>
+</html>
