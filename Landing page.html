@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ApnaHissa | Architectural Solutions</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f8f9fa;
+            overflow-x: hidden;
+        }
+        .side-text {
+            writing-mode: vertical-rl;
+            transform: rotate(180deg);
+            color: #a0aec0; /* text-gray-400 */
+        }
+        .main-container {
+            position: relative;
+            width: 100%;
+        }
+        @media (max-width: 1280px) {
+            .side-text-container {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body class="text-gray-800">
+
+    <div class="main-container mx-auto">
+        <header class="fixed top-0 left-0 right-0 z-30 py-6 px-4 sm:px-6 lg:px-8">
+            <div class="max-w-7xl mx-auto px-4">
+                <div class="flex justify-between items-center">
+                    <div class="text-2xl font-bold text-gray-800">ApnaHissa*</div>
+                    <nav class="hidden md:flex items-center space-x-1 bg-white/20 backdrop-blur-md p-1 rounded-full">
+                        <a href="#" class="px-5 py-2 text-sm font-medium text-gray-900 bg-white rounded-full">Home</a>
+                        <a href="#" class="px-5 py-2 text-sm font-medium text-gray-700 hover:bg-white/50 rounded-full transition-colors">Booking page</a>
+                        <a href="#" class="px-5 py-2 text-sm font-medium text-gray-700 hover:bg-white/50 rounded-full transition-colors">Services</a>
+                        <a href="#" class="px-5 py-2 text-sm font-medium text-gray-700 hover:bg-white/50 rounded-full transition-colors">Portfolio</a>
+                    </nav>
+                    <div class="flex items-center space-x-4">
+                        <a href="C:\Users\vivek\OneDrive\Desktop\MSD project\login and signup.html" class="px-5 py-2 bg-gray-900 text-white text-sm font-medium rounded-full shadow hover:bg-gray-800 transition">
+                            Login
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </header>
+        <div class="side-text-container hidden xl:block">
+            <div class="fixed top-1/4 left-8 text-gray-400 text-sm space-y-12">
+                <p class="w-40">Concept for a corporate website.</p>
+                <p class="w-60">We provide affordable, energy-efficient, and well-designed homes for your needs.</p>
+            </div>
+            <div class="fixed top-1/3 right-8 text-gray-400 text-sm space-y-12 text-right">
+                <p class="w-48">Every room is tailored to your vision, ensuring a unique living experience.</p>
+                <p class="w-40">Modern Architectural Solutions.</p>
+            </div>
+             <div class="fixed bottom-8 right-8 text-gray-500 text-sm">
+                <span>UI/UX</span>
+                <span class="ml-12">2024</span>
+            </div>
+        </div>
+
+        <main class="relative">
+            <section class="relative h-[700px] md:h-screen w-full flex items-center justify-center text-white">
+                <div class="absolute inset-0">
+                    <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" 
+                         alt="Modern architectural home" 
+                         class="w-full h-full object-cover">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/30 via-black/20 to-transparent"></div>
+                </div>
+                <div class="relative z-10 text-center px-4 -mt-24">
+                    <h1 class="text-4xl md:text-6xl font-bold leading-tight">Experience living<br>beyond expectations.</h1>
+                    <p class="mt-4 max-w-xl mx-auto text-gray-200">Enhance a life where luxury meets comfort, creating extraordinary moments beyond your expectations.</p>
+                </div>
+            </section>
+            <section class="py-20 md:py-32 bg-white">
+                <div class="max-w-4xl mx-auto px-4 text-center">
+                    <h2 class="text-4xl md:text-5xl font-bold text-gray-900">Shaping spaces around your vision.</h2>
+                    <div class="flex justify-center my-8">
+                        <img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?q=80&w=2070&auto=format&fit=crop" 
+                             alt="Luxury car in front of a modern building"
+                             class="w-48 h-24 object-cover rounded-lg shadow-xl">
+                    </div>
+                    <p class="mt-6 max-w-2xl mx-auto text-gray-600">
+                        We craft unique spaces that seamlessly blend your vision with timeless design, ensuring every detail reflects your personality and aspirations.
+                    </p>
+                    <div class="mt-10 flex justify-center items-center space-x-4">
+                        <button class="bg-gray-900 text-white px-7 py-3 rounded-lg font-semibold hover:bg-gray-800 transition-colors">Keep in Touch</button>
+                        <button class="border border-gray-300 text-gray-700 px-7 py-3 rounded-lg font-semibold hover:bg-gray-100 transition-colors">Learn More</button>
+                    </div>
+                </div>
+            </section>
+            <section class="py-10 bg-white">
+                <div class="max-w-7xl mx-auto px-4">
+                    <img src="https://images.unsplash.com/photo-1600585152220-90363fe7e115?q=80&w=2070&auto=format&fit=crop" 
+                         alt="Interior of a modern luxury home"
+                         class="w-full h-auto object-cover rounded-2xl shadow-lg">
+                </div>
+            </section>
+        </main>
+    </div>
+
+</body>
+</html>
